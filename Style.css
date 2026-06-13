@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: #e8edff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  max-width: 430px;
+  width: 100%;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.hero {
+  height: 240px;
+  background: linear-gradient(
+    135deg,
+    #4834d4,
+    #3c2ce7
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.music-icon {
+  font-size: 80px;
+}
+
+.content {
+  padding: 40px 32px;
+}
+
+h1 {
+  text-align: center;
+  color: #1f2d5a;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.description {
+  text-align: center;
+  color: #7d8495;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.plan-box {
+  background: #f5f7ff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.plan-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e8ebff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.plan-left h2 {
+  font-size: 1rem;
+  color: #1f2d5a;
+}
+
+.plan-left p {
+  color: #7d8495;
+  margin-top: 4px;
+}
+
+.change-link {
+  color: #3c2ce7;
+  font-weight: 700;
+}
+
+.payment-btn {
+  width: 100%;
+  border: none;
+  background: #3c2ce7;
+  color: white;
+  padding: 16px;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 12px 20px rgba(60,44,231,0.3);
+  transition: 0.3s;
+}
+
+.payment-btn:hover {
+  background: #2e20c9;
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  width: 100%;
+  margin-top: 18px;
+  background: transparent;
+  border: none;
+  color: #6f7688;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.cancel-btn:hover {
+  color: #222;
+}
+
+#feedback {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.success {
+  color: green;
+}
+
+.cancelled {
+  color: crimson;
+}
+
+@media (max-width: 480px) {
+
+  .content {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .plan-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+.powered{
+text-align:center;
+}
